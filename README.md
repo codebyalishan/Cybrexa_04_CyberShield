@@ -2,7 +2,7 @@
 
 Cybrexa Cybersecurity Internship — **Capstone Project 04/04**
 
-**Live demo:** _add deployed URL here_
+**Live demo:** cybrexa-cybershield.netlify.app
 
 ## Modules
 
